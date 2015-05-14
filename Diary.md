@@ -2,7 +2,7 @@
 Conchita, one of the owners of this project, presented what are the main resources inside the Seismometer database. There are XML files capturing daily changes that cover data from Generalitat web pages. 
 The team was divided between those who identify the new entities that the Generalitat have created as part of their structure from April 2013 until now and sort them out by department, and, those who focus on analyzing which mayors keep power on catalonia towns.  
 
-Issues:
+## Issues:
 1. XML files didn't contain data time information.  
 2. SQL only contains one change related to which date the entities were captured and when they were no longer captured.
 3. There were some verifications and test with SQL query.   
